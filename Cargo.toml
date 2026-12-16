@@ -1,0 +1,18 @@
+[package]
+name = "icalendar"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "iCalendar (RFC 5545) parsing and generation shaped like the icalendar gem: calendars, events, todos, alarms, line folding and escaping."
+repository = "https://github.com/Bindles/icalendar"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/icalendar"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = { version = "0.10" }
+thiserror = { version = "2" }
